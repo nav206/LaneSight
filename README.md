@@ -9,3 +9,13 @@ What I want it to be:
 Bikes API feeds to surface real-time shared-bike availability across the city.
 • Engineering a scoring pipeline that generates route safety and comfort summary by evaluating protected bike-lane
 coverage, elevation profiles, road surface quality, and crowd-sourced road-closure reports.
+
+
+ToDo:
+
+[] add elevation profile
+[] deploy it on CF
+[] verify bike lanes
+[] verify lane category
+[] add the lyft bikes API (cross reference with current one)
+[] make it mobile friendly
